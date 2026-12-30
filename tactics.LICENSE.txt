@@ -1,0 +1,8 @@
+tactics.json: Bosskarten in eigenen Worten nach den Quellen im Feld "sources".
+
+Die Karten für Hyjal und Onyxia nutzen Bossguides von Classic WoW Forever, https://classicwowforever.com/boss-guides/council-of-thorns/ und die dort verlinkten Seiten.
+© 2026 Classic WoW Forever, lizenziert unter Creative Commons Namensnennung 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Bearbeitet durch RaidFlow: gekürzt, übersetzt, neu gegliedert und mit Zeiten aus einem eigenen Kampflog abgeglichen. Keine Bilder, keine Simulationswerte.
+World of Warcraft und die Namen der Fähigkeiten gehören Blizzard Entertainment.

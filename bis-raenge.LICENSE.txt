@@ -1,0 +1,7 @@
+bis-raenge.json enthält Ranglisten von Classic WoW Forever, https://classicwowforever.com/bis-list/
+© 2026 Classic WoW Forever, lizenziert unter Creative Commons Namensnennung 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/
+
+Bearbeitet durch RaidFlow: übernommen sind nur Platz, Reihenfolge und Gegenstands-ID, gekürzt auf fünf Ränge je Platz.
+Texte, Simulationswerte und Bilder der Seite sind nicht enthalten. Die Quelle jeder Liste steht im Feld "url".
+World of Warcraft und die Namen der Gegenstände gehören Blizzard Entertainment.
